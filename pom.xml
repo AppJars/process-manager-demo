@@ -29,7 +29,7 @@
         <maven.compiler.target>21</maven.compiler.target>
         <appjars.process-manager.version>2.0.0</appjars.process-manager.version>
         <vaadin.version>25.2.0</vaadin.version>
-        <spring.boot.version>4.0.4</spring.boot.version>
+        <spring.boot.version>4.1.0</spring.boot.version>
     </properties>
 
     <repositories>
