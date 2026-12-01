@@ -77,7 +77,7 @@ starts.
 
 | Property | Demo value | Purpose |
 | --- | --- | --- |
-| `vaadin.i18n.provider` | `com.appjars.utils.i18n.DefaultI18nProvider` | Loads translations from `messages_*.properties`. |
+| `vaadin.i18n.provider` | `com.appjars.utils.i18n.AppjarsI18nProvider` | Loads translations from `messages_*.properties`. |
 
 ## Production build
 
