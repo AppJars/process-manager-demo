@@ -90,7 +90,7 @@ mvn clean package -Pproduction
 Run it with:
 
 ```bash
-java -jar target/appjars-process-manager-demo-2.0.0.jar
+java -jar target/appjars-process-manager-demo-2.0.1.jar
 ```
 
 ## Stop and reset
@@ -102,4 +102,4 @@ and delete the `data` directory; the seed will be recreated on the next startup.
 
 - [AppJars](https://www.appjars.com)
 - [AppJars documentation](https://docs.appjars.com/)
-- [Process Manager 2.0.0 Maven artifact](https://maven.appjars.com/com/appjars/appjars-process-manager-flow/2.0.0/appjars-process-manager-flow-2.0.0.pom)
+- [Process Manager 2.0.1 Maven artifact](https://maven.appjars.com/com/appjars/appjars-process-manager-flow/2.0.1/appjars-process-manager-flow-2.0.1.pom)
