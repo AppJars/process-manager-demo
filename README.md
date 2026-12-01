@@ -102,4 +102,6 @@ and delete the `data` directory; the seed will be recreated on the next startup.
 
 - [AppJars](https://www.appjars.com)
 - [AppJars documentation](https://docs.appjars.com/)
+- [Process Manager documentation](https://docs.appjars.com/process-manager/overview/)
+- [Process Manager in the AppJars catalog](https://www.appjars.com/catalog/process-manager/)
 - [Process Manager 2.0.1 Maven artifact](https://maven.appjars.com/com/appjars/appjars-process-manager-flow/2.0.1/appjars-process-manager-flow-2.0.1.pom)
